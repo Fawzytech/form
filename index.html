@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+    <!--  Div for logo-->
+      <div>
+        <img src="aiti-logo.a813a3ab.svg" alt="">
+      </div>
+      <!-- Nav items -->
+       <div class="nav-container">
+        <a href="">Home</a>
+        <a href="">About</a>
+        <a href="">Course</a>
+       </div>
+       <!-- Buttons -->
+       <div>
+        <button class="btn-1">Login</button>
+        <button class="btn-2">Enroll Now</button>
+       </div>
+    </div>
+    <div class="section">
+        <!-- image -->
+         <div class="img-wrapper">
+            <img src="aiti-logo.a813a3ab.svg" alt="">
+         </div>
+                     <h1>Sign up</h1>
+         <!-- form below -->
+          <form action="" method="form">
+            <!-- First Name -->
+                <div class="label-container">
+                <label for="fname"> Firstname</label>
+                <br>
+                <input type="text" placeholder="Enter your first name" id="fname" required>
+            <!-- Last Name -->
+             <label for="lname" class="last"> Lastname</label>
+             <br>
+             <input type="text" placeholder="Enter your last name" id="lname" required>
+                </div>
+            <!-- Emial -->
+                <div class="email">
+                <label for="email"> Email</label>
+                <input type="email" placeholder="Enter your Email" id="email" required>
+                </div>
+            <!-- Place Number -->
+                <div class="pnum">
+                <label for="pnum"> Phone</label>
+                <input type="tel" placeholder="Enter a Phone number" id="pnum">
+                </div>
+            <!-- Password -->
+                <div class="password">
+                    <label for="pword"> Password</label>
+                    <input type="password" placeholder="Your Password" id="pword" required>
+                </div>
+            <!-- Gender -->
+                <div class="gender">
+                    <label for="gender">Gender</label>
+                    <select name="gender" id="gender">
+                        <option value="male">Male</option>
+                        <option value="female">Female</option>
+                        <option value="neutral">Neutral</option>
+                    </select>
+                </div>
+            <!-- Adult Verification -->
+                <label for="age"> Are you 18 and above</label>
+                <input type="checkbox" name="age" id="age" required>
+                <br>
+                <button type="submit"> Submit</button>
+          </form>
+    </div>
+</body>
+</html>
